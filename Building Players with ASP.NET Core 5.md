@@ -175,17 +175,3 @@ Now it is up to you! Work on your player's algorithm. Test your player with your
 Here is a very useful tips for debugging your player: You will frequently need to look at game board data. The helper library can help you in such situations. You have to use Visual Studio's *Immediate Window* like this:
 
 ![Display game board in *Immediate Window*](images/vs2019-debugger-immediate-window.png)
-
-## Run Player Locally
-
-If you have a server or cloud environment like *Microsoft Azure* reachable from the public Internet, you can run your player there and make it available on a public IP address. If you don't have such an environment, we recommend trying [*ngrok*](https://ngrok.com/) or [*localtunnel*](https://theboroer.github.io/localtunnel-www/). In this example we will use *ngrok*.
-
-**Caution:** System's like *ngrok* will make a port on your local computer temporarily available on the Internet. Make sure to care for proper protection and disable the tunnel whenever you do not need it.
-
-To get started, install *ngrok*.
-
-Start your player in the *Visual Studio 2019* debugger as discussed above.
-
-Now you can make your player available on the internet using the following command in the console: `ngrok http http://localhost:5000`. This command will give you a https-URL accessible over the public internet.
-
-
