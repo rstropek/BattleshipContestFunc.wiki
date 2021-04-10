@@ -1,3 +1,7 @@
+- [Introduction](#introduction)
+- [Installing *ngrok*](#installing-ngrok)
+- [Create Tunnel](#create-tunnel)
+
 ## Introduction
 
 If you have a server reachable from the public Internet or a cloud environment like [*Microsoft Azure*](https://azure.microsoft.com/), you can run deploy your player to it and run your player. However, many people might not have a publicly reachable server at their disposal. Don't worry, we got you covered. You can still participate in the *Battleship Coding Contest* by running your player locally and making it available at least temporarily on the public Internet.
