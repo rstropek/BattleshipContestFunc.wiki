@@ -50,7 +50,7 @@ Our player does not have its own user interface. Therefore, uncheck the *Launch 
 
 ## Add NuGet Package
 
-We have created a NuGet package (=helper library) for building computer players in C#. Start the *NuGet Package Manager* to add it.
+We have created a NuGet package (=helper library) for building computer players in C# (see also [[.NET Helper Library]]). Start the *NuGet Package Manager* to add it.
 
 ![Start *NuGet Package Manager*](images/vs2019-manage-nuget.png)
 
