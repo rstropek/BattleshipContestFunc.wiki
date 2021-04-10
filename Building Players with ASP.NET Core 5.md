@@ -1,3 +1,15 @@
+- [Introduction](#introduction)
+- [Create Project](#create-project)
+- [Configure Debugging](#configure-debugging)
+- [Add NuGet Package](#add-nuget-package)
+- [Create Player API](#create-player-api)
+- [Test Our Player](#test-our-player)
+  - [Start Debugging](#start-debugging)
+  - [Test *getReady* API Endpoint](#test-getready-api-endpoint)
+  - [Test *getShots* API Endpoint](#test-getshots-api-endpoint)
+- [Enhance The Player](#enhance-the-player)
+- [Next Steps](#next-steps)
+
 ## Introduction
 
 Computer players for the *Battleship Coding Contest* are technically web APIs that adhere to the *Battleship Coding Contest Player API* (for details see [*Open API Specification* for the API](https://app.swaggerhub.com/apis/rstropek/BattleshipCodingContestPlayer/0.1). This document describes how to build such a computer player using ASP.NET Core 5.
@@ -132,7 +144,7 @@ Run the player in your debugger by pressing *F5* or hitting the green *Play* but
 
 ![Start debugging](images/vs2019-start-debugging.png)
 
-## Test *getReady* API Endpoint
+### Test *getReady* API Endpoint
 
 It is a good idea to test your player locally before registering it on the *Battleship Coding Contest* website. You can use any web API client of your choice. Good, free options are e.g.:
 
@@ -150,7 +162,7 @@ Let's take *Postman* as an example. The request would like this:
 
 ![*getReady* in *Postman*](images/postman-getReady.png)
 
-## Test *getShots* API Endpoint
+### Test *getShots* API Endpoint
 
 Next, let us test the `getShots` API endpoint.
 
@@ -177,3 +189,10 @@ Now it is up to you! Work on your player's algorithm. Test your player with your
 Here is a very useful tips for debugging your player: You will frequently need to look at game board data. The helper library can help you in such situations. You have to use Visual Studio's *Immediate Window* like this:
 
 ![Display game board in *Immediate Window*](images/vs2019-debugger-immediate-window.png)
+
+## Next Steps
+
+Now that you have created a player, your have to make it available for the *Battleship Coding Contest*. You have multiple options to do that:
+
+* Deploy your player's web API to a server or a cloud environment that is accessible over the public internet.
+* [[Running Players Locally]]
