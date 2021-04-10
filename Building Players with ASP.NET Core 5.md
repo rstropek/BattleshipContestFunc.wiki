@@ -12,7 +12,7 @@
 
 ## Introduction
 
-Computer players for the *Battleship Coding Contest* are technically web APIs that adhere to the *Battleship Coding Contest Player API* (for details see [*Open API Specification* for the API](https://app.swaggerhub.com/apis/rstropek/BattleshipCodingContestPlayer/0.1). This document describes how to build such a computer player using ASP.NET Core 5.
+Computer players for the *Battleship Coding Contest* are technically web APIs. For a general description of the player web API see chapter [[Player Web API]]. This document describes how to build a computer player using ASP.NET Core 5.
 
 **Note:** This tutorial is based on the latest version of *Visual Studio 2019*. If you use an older version of Visual Studio, the *Create Project* wizard might look slightly different.
 
