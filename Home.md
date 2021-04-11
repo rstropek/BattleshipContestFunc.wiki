@@ -5,7 +5,8 @@ Welcome to the *Battleship Coding Contest* Wiki! Here you will find the document
 2. Building players
    1. [[Player Web API]]
    2. [[Building Players with ASP.NET Core 5]]
-   3. [[.NET Helper Library]]
+   3. [[Building Players with Azure Functions and .NET 5]]
+   4. [[.NET Helper Library]]
 
 3. Running players
    1. [[Running Players Locally]]

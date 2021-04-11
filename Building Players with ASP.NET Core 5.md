@@ -148,9 +148,9 @@ Run the player in your debugger by pressing *F5* or hitting the green *Play* but
 
 It is a good idea to test your player locally before registering it on the *Battleship Coding Contest* website. You can use any web API client of your choice. Good, free options are e.g.:
 
-* [*Postman*](https://www.postman.com/)
-* [*REST Client* extension for *Visual Studio Code*](https://marketplace.visualstudio.com/items?itemName=humao.rest-client)
-* [*Insomnia*](https://insomnia.rest/)
+- [*Postman*](https://www.postman.com/)
+- [*REST Client* extension for *Visual Studio Code*](https://marketplace.visualstudio.com/items?itemName=humao.rest-client)
+- [*Insomnia*](https://insomnia.rest/)
 
 First, let us test the `getReady` API endpoint of our player. It is used to inform a player that a tournament with game requests is coming up.
 
@@ -194,5 +194,5 @@ Here is a very useful tips for debugging your player: You will frequently need t
 
 Now that you have created a player, your have to make it available for the *Battleship Coding Contest*. You have multiple options to do that:
 
-* Deploy your player's web API to a server or a cloud environment that is accessible over the public internet.
-* [[Running Players Locally]]
+- Deploy your player's web API to a server or a cloud environment that is accessible over the public internet.
+- [[Running Players Locally]]
