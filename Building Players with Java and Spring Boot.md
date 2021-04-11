@@ -2,9 +2,8 @@
 - [Create Project](#create-project)
 - [Create Player API](#create-player-api)
 - [Test Our Player](#test-our-player)
-	- [Run the Player](#run-the-player)
-	- [Test *getReady* API Endpoint](#test-getready-api-endpoint)
-	- [Test *getShots* API Endpoint](#test-getshots-api-endpoint)
+  - [Run the Player](#run-the-player)
+  - [Testing Your Player](#testing-your-player)
 - [Enhance The Player](#enhance-the-player)
 - [Next Steps](#next-steps)
 
@@ -16,7 +15,7 @@ Computer players for the *Battleship Coding Contest* are technically web APIs. F
 
 ## Create Project
 
-Our first step is creating a new Spring Boot project. For that, open your Internet Browser and navigate to https://start.spring.io/. On the left hand side of this tool, you can select your project's properties. Set the following values:
+Our first step is creating a new Spring Boot project. For that, open your Internet Browser and navigate to [*https://start.spring.io/*](https://start.spring.io/). On the left hand side of this tool, you can select your project's properties. Set the following values:
 
 **NOTE**: These values are only suggestions. If you prefer using different settings feel free to do so.
 
@@ -31,7 +30,7 @@ Our first step is creating a new Spring Boot project. For that, open your Intern
 - **Packaging**: Jar
 - **Java**: Depends on the Java version you have installed on your machine. I'll go with 11.
 
-On the right hand side you can choose your project's dependencies. Click on *Add Dependencies*. Start typing to search for *Spring Web* and add this dependency by clicking it. 
+On the right hand side you can choose your project's dependencies. Click on *Add Dependencies*. Start typing to search for *Spring Web* and add this dependency by clicking it.
 
 ![Spring Initializr](images/java-player/start-spring-io.png)
 
@@ -75,27 +74,28 @@ package net.coderdojo.linz.BsccDemoPlayer.dto;
  */
 public class GetShotRequest {
 
-	/**
-	 * Last shot of the game.
-	 */
-	private String lastShot;
-	/**
-	 * Board content as a 100 character (10 lines with 10 characters each) long string. Each character represents a square on
-	 * the battleship board. W stands for Water, H stands for Hit Ship, X stands for Sunken Ship blank stands for Unknown Content.
-	 */
-	private String board;
+    /**
+     * Last shot of the game.
+     */
+    private String lastShot;
+    /**
+     * Board content as a 100 character (10 lines with 10 characters each) long string. Each character represents a square on
+     * the battleship board. W stands for Water, H stands for Hit Ship, X stands for Sunken Ship blank stands for Unknown Content.
+     */
+    private String board;
 
-	public String getLastShot() {
-		return lastShot;
-	}
+    public String getLastShot() {
+        return lastShot;
+    }
 
-	public String getBoard() {
-		return board;
-	}
+    public String getBoard() {
+        return board;
+    }
 }
 ```
 
 Delete everything inside the class `PlayerService` and insert the below code.
+
 ```java
 package net.coderdojo.linz.BsccDemoPlayer.service;
 
@@ -113,32 +113,33 @@ import net.coderdojo.linz.BsccDemoPlayer.dto.GetShotRequest;
 @Service
 public class PlayerService {
 
-	/**
-	 * Calculates the next shot for each passed request.
-	 * @param getShotRequests An array of requests containing the boards and last moves of each game.
-	 * @return A String array containing the next moves of the player.
-	 */
-	public String[] getNextShots(GetShotRequest[] getShotRequests) {
-		return Arrays.stream(getShotRequests).map(this::getNextShot).toArray(String[]::new);
-	}
+    /**
+     * Calculates the next shot for each passed request.
+     * @param getShotRequests An array of requests containing the boards and last moves of each game.
+     * @return A String array containing the next moves of the player.
+     */
+    public String[] getNextShots(GetShotRequest[] getShotRequests) {
+        return Arrays.stream(getShotRequests).map(this::getNextShot).toArray(String[]::new);
+    }
 
-	/**
-	 * Calculates the next shot for the passed request.
-	 * @param getShotRequest The request containing the board and last move of the game.
-	 * @return A String containing the next moves of the player.
-	 */
-	private String getNextShot(GetShotRequest getShotRequest) {
-		// The below code simply generates a random shot solution. Replace this code with your own player logic.
-		Random random = new Random();
-		char column = (char)(random.nextInt(10) + 'A');
-		int row = random.nextInt(10);
-		return MessageFormat.format("{0}{1}", column, row);
-	}
+    /**
+     * Calculates the next shot for the passed request.
+     * @param getShotRequest The request containing the board and last move of the game.
+     * @return A String containing the next moves of the player.
+     */
+    private String getNextShot(GetShotRequest getShotRequest) {
+        // The below code simply generates a random shot solution. Replace this code with your own player logic.
+        Random random = new Random();
+        char column = (char)(random.nextInt(10) + 'A');
+        int row = random.nextInt(10);
+        return MessageFormat.format("{0}{1}", column, row);
+    }
 }
 
 ```
 
 Delete everything inside the class `PlayerController` and insert the below code.
+
 ```java
 package net.coderdojo.linz.BsccDemoPlayer.controller;
 
@@ -157,37 +158,37 @@ import net.coderdojo.linz.BsccDemoPlayer.service.PlayerService;
 @RestController
 public class PlayerController {
 
-	private final PlayerService playerService;
+    private final PlayerService playerService;
 
-	/**
-	 * The constructor of the PlayerController. It is invoked automatically by the Application to create the controller.
-	 * Also the PlayerService is injected automatically.
-	 * @param playerService The service responsible for calculating player moves.
-	 */
-	public PlayerController(PlayerService playerService) {
-		this.playerService = playerService;
-	}
+    /**
+     * The constructor of the PlayerController. It is invoked automatically by the Application to create the controller.
+     * Also the PlayerService is injected automatically.
+     * @param playerService The service responsible for calculating player moves.
+     */
+    public PlayerController(PlayerService playerService) {
+        this.playerService = playerService;
+    }
 
-	/**
-	 * Get Player Ready
-	 * @return 200 OK
-	 */
-	@GetMapping("getReady")
-	public ResponseEntity<Void> getReady() {
-		// Simply returns 200 OK to indicate that the Player is ready
-		return ResponseEntity.ok().build();
-	}
+    /**
+     * Get Player Ready
+     * @return 200 OK
+     */
+    @GetMapping("getReady")
+    public ResponseEntity<Void> getReady() {
+        // Simply returns 200 OK to indicate that the Player is ready
+        return ResponseEntity.ok().build();
+    }
 
-	/**
-	 * Calculates the next shots for the given boards.
-	 * @param getShotRequests the object containing the requests for shots the player has to make.
-	 * @return an array of Strings containing the shots of the player.
-	 */
-	@PostMapping("getShots")
-	public ResponseEntity<String[]> getShots(@RequestBody GetShotRequest[] getShotRequests) {
-		// Returns the result of the service call with the HTTP status code 200 OK
-		return ResponseEntity.ok(playerService.getNextShots(getShotRequests));
-	}
+    /**
+     * Calculates the next shots for the given boards.
+     * @param getShotRequests the object containing the requests for shots the player has to make.
+     * @return an array of Strings containing the shots of the player.
+     */
+    @PostMapping("getShots")
+    public ResponseEntity<String[]> getShots(@RequestBody GetShotRequest[] getShotRequests) {
+        // Returns the result of the service call with the HTTP status code 200 OK
+        return ResponseEntity.ok(playerService.getNextShots(getShotRequests));
+    }
 }
 ```
 
@@ -201,43 +202,11 @@ Run the player in IntelliJ IDEA by pressing the green *Play* button (red box) on
 
 ![Run](images/java-player/run.png)
 
-### Test *getReady* API Endpoint
+### Testing Your Player
 
-It is a good idea to test your player locally before registering it on the *Battleship Coding Contest* website. You can use any web API client of your choice. Good, free options are e.g.:
+Congratulations! Your player is running 👍.
 
-* [*Postman*](https://www.postman.com/)
-* [*REST Client* extension for *Visual Studio Code*](https://marketplace.visualstudio.com/items?itemName=humao.rest-client)
-* [*Insomnia*](https://insomnia.rest/)
-
-First, let us test the `getReady` API endpoint of our player. It is used to inform a player that a tournament with game requests is coming up.
-
-```txt
-GET https://localhost:8080/getReady
-```
-
-Let's take *Insomnia* as an example. The request would like this:
-
-![*getReady* in *Postman*](images/java-player/insomnia-getReady.png)
-
-### Test *getShots* API Endpoint
-
-Next, let us test the `getShots` API endpoint.
-
-```txt
-POST https://localhost:8080/getShots
-Content-Type: application/json
-
-[
-    {
-        "lastShot": "A1",
-        "board": "        W                     H                                       H         WWWW                "
-    }
-]
-```
-
-In *Insomnia*, the request would look like this:
-
-![*getShots* ins *Postman*](images/java-player/insomnia-getShots.png)
+You have various options to test your player locally. See [[Test Players Locally]] for more information on that topic.
 
 ## Enhance The Player
 
@@ -247,5 +216,5 @@ Now it is up to you! Work on your player's algorithm. Test your player with your
 
 Now that you have created a player, you have to make it available for the *Battleship Coding Contest*. You have multiple options to do that:
 
-* Deploy your player's web API to a server or a cloud environment that is accessible over the public internet.
-* [[Running Players Locally]]
+- Deploy your player's web API to a server or a cloud environment that is accessible over the public internet.
+- [[Running Players Locally]]

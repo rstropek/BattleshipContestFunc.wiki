@@ -5,6 +5,7 @@
 - [Create Player API](#create-player-api)
 - [Test Our Player](#test-our-player)
   - [Start Debugging](#start-debugging)
+  - [Testing Your Player](#testing-your-player)
 - [Enhance The Player](#enhance-the-player)
 - [Next Steps](#next-steps)
 
@@ -141,6 +142,8 @@ namespace BsccDemoPlayer.Controllers
 Run the player in your debugger by pressing *F5* or hitting the green *Play* button.
 
 ![Start debugging](images/vs2019-start-debugging.png)
+
+### Testing Your Player
 
 Congratulations! Your player is running 👍.
 
