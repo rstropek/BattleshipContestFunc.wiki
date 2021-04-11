@@ -25,4 +25,28 @@ During a tournament in the *Battleship Coding Contest*, multiple simultaneous ga
 
 Therefore, the *getShots* operation of your player has to calculate and return next shots for multiple, simultaneous games. The player has to respond within max. 3 seconds with a success status code (200). In case of an error, the current game is stopped and repeated. If a player causes too many errors in a tournament, the tournament is stopped.
 
-The result of *getShots* has to be an array of the player's shots. Each shot's first letter represents the column (*A* for first column, *B* for second, etc.). The second letter represents the row (*1* for first row, *2* for second, etc.). The computer player has to return a shot location for each shot request in the request body. Therefore, the size of the array in the response body has to be identical to the size of the array in the request body.
+Here is an example for a *getShot* request body. It contains requests for shots in two simultaneous games:
+
+```txt
+POST https://<your-player-url>/getShots
+Content-Type: application/json
+
+[
+    {
+        "lastShot": "I1",
+        "board": "        W                     H                                       H         WWWW                "
+    },
+    {
+        "lastShot": "D1",
+        "board": "   W        HH                             W              WWW                   WXXXW               "
+    }
+]
+```
+
+`lastShot` contains your previous shot in this game. `board` represents the board content as a 100 character (10 lines with 10 characters each) long string. Each character represents a square on the 10x10 battleship board. *W* stands for *Water*, *H* stands for *Hit Ship*, *X* stands for *Sunken Ship*, blank stands for *Unknown Content*.
+
+The result of *getShots* has to be an array of the player's shots. Each shot's first letter represents the column (*A* for first column, *B* for second, etc.). The second letter represents the row (*1* for first row, *2* for second, etc.). The computer player has to return a shot location for each shot request in the request body. Therefore, the size of the array in the response body has to be identical to the size of the array in the request body. Here is a possible result for the request shown above:
+
+```txt
+["J1", "D2"]
+```
