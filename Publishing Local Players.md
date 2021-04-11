@@ -19,13 +19,13 @@ For temporarily publishing a port on your computer on the Internet, we recommend
 
 **Note:** Many advanced features of the *ngrok* service used in this tutorial require that you sign up for an account and install an *Authtoken*. Therefore, you need to perform the following simple steps:
 
-* Sign-up for a (free) account of *ngrok*. Once you have done that, you get access to your [*ngrok* dashboard](https://dashboard.ngrok.com/).
-* Install *ngrok* on your computer [from your dashboard](https://dashboard.ngrok.com/get-started/setup).
-* Install the *Authtoken* you can get [from your dashboard](https://dashboard.ngrok.com/get-started/your-authtoken).
+- Sign-up for a (free) account of *ngrok*. Once you have done that, you get access to your [*ngrok* dashboard](https://dashboard.ngrok.com/).
+- Install *ngrok* on your computer [from your dashboard](https://dashboard.ngrok.com/get-started/setup).
+- Install the *Authtoken* you can get [from your dashboard](https://dashboard.ngrok.com/get-started/your-authtoken).
 
 ## Create Tunnel
 
-Now you can setup your tunnel. The below subsections describe how to create a tunnels for different player types.
+Now you can setup your tunnel. The subsections below describe how to create a tunnels for different player types.
 
 **Note:** There is no need to restart the *ngrok* tunnel whenever you restart your player or start a new debugging session.
 
@@ -34,7 +34,6 @@ Now you can setup your tunnel. The below subsections describe how to create a tu
 Create your tunnel with one single command: `ngrok http https://localhost:5001`. Voila, now you have a public URL that you can use with the *Battleship Coding Contest*.
 
 ![Opened *ngrok* tunnel](images/ngrok-tunnel.jpg)
-
 
 ### Java with Spring Boot
 
@@ -47,5 +46,3 @@ Create your tunnel with one single command: `ngrok http http://localhost:8080`. 
 ### Other Players
 
 If you use a different platform, you can create a tunnel the command `ngrok http <HOST>:<PORT>`.
-
-

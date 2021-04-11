@@ -5,8 +5,7 @@
 - [Test Our Player](#test-our-player)
   - [Run Without Debugging](#run-without-debugging)
   - [Start Debugging](#start-debugging)
-  - [Test *getReady* API Endpoint](#test-getready-api-endpoint)
-  - [Test *getShots* API Endpoint](#test-getshots-api-endpoint)
+  - [Testing Your Player](#testing-your-player)
 - [Enhance The Player](#enhance-the-player)
 - [Next Steps](#next-steps)
 
@@ -125,43 +124,11 @@ At this point, your worker process will be paused, waiting for the debugger to b
 
 Once the debugger is attached, the process execution will resume and you will be able to debug.
 
-### Test *getReady* API Endpoint
+### Testing Your Player
 
-It is a good idea to test your player locally before registering it on the *Battleship Coding Contest* website. You can use any web API client of your choice. Good, free options are e.g.:
+Congratulations! Your player is running 👍.
 
-- [*Postman*](https://www.postman.com/)
-- [*REST Client* extension for *Visual Studio Code*](https://marketplace.visualstudio.com/items?itemName=humao.rest-client)
-- [*Insomnia*](https://insomnia.rest/)
-
-First, let us test the `getReady` API endpoint of our player. It is used to inform a player that a tournament with game requests is coming up.
-
-```txt
-GET http://localhost:7071/api/getReady
-```
-
-Let's take *Postman* as an example. The request would like this:
-
-![*getReady* in *Postman*](images/postman-getReady-func.png)
-
-### Test *getShots* API Endpoint
-
-Next, let us test the `getShots` API endpoint.
-
-```txt
-POST http://localhost:7071/api/getShots
-Content-Type: application/json
-
-[
-    {
-        "lastShot": "A1",
-        "board": "        W                     H                                       H         WWWW                "
-    }
-]
-```
-
-In *Postman*, the request would look like this:
-
-![*getShots* ins *Postman*](images/postman-getShots-func.png)
+You have various options to test your player locally. See [[Test Players Locally]] for more information on that topic.
 
 ## Enhance The Player
 
@@ -176,4 +143,4 @@ Here is a very useful tips for debugging your player: You will frequently need t
 Now that you have created a player, your have to make it available for the *Battleship Coding Contest*. You have multiple options to do that:
 
 - Deploy your player's web API to a server or a cloud environment that is accessible over the public internet.
-- [[Running Players Locally]]
+- [[Publishing Local Players]]

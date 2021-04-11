@@ -10,4 +10,5 @@ Welcome to the *Battleship Coding Contest* Wiki! Here you will find the document
    5. [[Building Players with Java and Spring Boot]]
 
 3. Running players
-   1. [[Running Players Locally]]
+   1. [[Test Players Locally]]
+   2. [[Publishing Local Players]]

@@ -5,8 +5,6 @@
 - [Create Player API](#create-player-api)
 - [Test Our Player](#test-our-player)
   - [Start Debugging](#start-debugging)
-  - [Test *getReady* API Endpoint](#test-getready-api-endpoint)
-  - [Test *getShots* API Endpoint](#test-getshots-api-endpoint)
 - [Enhance The Player](#enhance-the-player)
 - [Next Steps](#next-steps)
 
@@ -144,43 +142,9 @@ Run the player in your debugger by pressing *F5* or hitting the green *Play* but
 
 ![Start debugging](images/vs2019-start-debugging.png)
 
-### Test *getReady* API Endpoint
+Congratulations! Your player is running 👍.
 
-It is a good idea to test your player locally before registering it on the *Battleship Coding Contest* website. You can use any web API client of your choice. Good, free options are e.g.:
-
-- [*Postman*](https://www.postman.com/)
-- [*REST Client* extension for *Visual Studio Code*](https://marketplace.visualstudio.com/items?itemName=humao.rest-client)
-- [*Insomnia*](https://insomnia.rest/)
-
-First, let us test the `getReady` API endpoint of our player. It is used to inform a player that a tournament with game requests is coming up.
-
-```txt
-GET https://localhost:5001/api/jacksparrow/getReady
-```
-
-Let's take *Postman* as an example. The request would like this:
-
-![*getReady* in *Postman*](images/postman-getReady.png)
-
-### Test *getShots* API Endpoint
-
-Next, let us test the `getShots` API endpoint.
-
-```txt
-POST https://localhost:5001/api/jacksparrow/getShots
-Content-Type: application/json
-
-[
-    {
-        "lastShot": "A1",
-        "board": "        W                     H                                       H         WWWW                "
-    }
-]
-```
-
-In *Postman*, the request would look like this:
-
-![*getShots* ins *Postman*](images/postman-getShots.png)
+You have various options to test your player locally. See [[Test Players Locally]] for more information on that topic.
 
 ## Enhance The Player
 
@@ -195,4 +159,4 @@ Here is a very useful tips for debugging your player: You will frequently need t
 Now that you have created a player, your have to make it available for the *Battleship Coding Contest*. You have multiple options to do that:
 
 - Deploy your player's web API to a server or a cloud environment that is accessible over the public internet.
-- [[Running Players Locally]]
+- [[Publishing Local Players]]

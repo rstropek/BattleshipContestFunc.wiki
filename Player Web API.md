@@ -5,7 +5,7 @@
 
 ## Introduction
 
-Technically, players for the *Battleship Coding Contest* are JSON-over-HTTP web APIs. The contest's runtime environment will call the players over the public Internet. Therefore, players need to be reachable from the public Internet. If you do not have a public server or cloud environment, don't worry, we got you covered (see [[Running Players Locally]]).
+Technically, players for the *Battleship Coding Contest* are JSON-over-HTTP web APIs. The contest's runtime environment will call the players over the public Internet. Therefore, players need to be reachable from the public Internet. If you do not have a public server or cloud environment, don't worry, we got you covered (see [[Publishing Local Players]]).
 
 The *Battleship Coding Contest* does **not** require a particular programming language, platform, or cloud environment. You can participate with any programming and runtime environment with which you can implement and run a web API as described below.
 
