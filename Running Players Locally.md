@@ -1,8 +1,8 @@
 - [Introduction](#introduction)
 - [Installing *ngrok*](#installing-ngrok)
 - [Create Tunnel](#create-tunnel)
-  - [ASP.NET Core 5](#aspnet-core-5building-players-with-aspnet-core-5md)
-  - [Java with Spring Boot](#java-with-spring-bootbuilding-players-with-java-and-spring-bootmd)
+  - [ASP.NET Core 5](#aspnet-core-5)
+  - [Java with Spring Boot](#java-with-spring-boot)
   - [Other Players](#other-players)
 
 ## Introduction
@@ -29,14 +29,14 @@ Now you can setup your tunnel. The below subsections describe how to create a tu
 
 **Note:** There is no need to restart the *ngrok* tunnel whenever you restart your player or start a new debugging session.
 
-### [ASP.NET Core 5](Building Players with ASP.NET Core 5.md)
+### ASP.NET Core 5
 
 Create your tunnel with one single command: `ngrok http https://localhost:5001`. Voila, now you have a public URL that you can use with the *Battleship Coding Contest*.
 
 ![Opened *ngrok* tunnel](images/ngrok-tunnel.jpg)
 
 
-### [Java with Spring Boot](Building Players with Java and Spring Boot.md)
+### Java with Spring Boot
 
 Create your tunnel with one single command: `ngrok http http://localhost:8080`. Voila, now you have a public URL that you can use with the *Battleship Coding Contest*.
 
