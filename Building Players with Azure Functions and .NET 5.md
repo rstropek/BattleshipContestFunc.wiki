@@ -142,5 +142,5 @@ Here is a very useful tips for debugging your player: You will frequently need t
 
 Now that you have created a player, your have to make it available for the *Battleship Coding Contest*. You have multiple options to do that:
 
-- Deploy your player's web API to a server or a cloud environment that is accessible over the public internet.
+- [Deploy your player's web API to *Microsoft Azure*](https://github.com/Azure/azure-functions-dotnet-worker#deploying-to-azure).
 - [[Publishing Local Players]]
