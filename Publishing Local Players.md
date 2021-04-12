@@ -11,7 +11,7 @@ If you have a server reachable from the public Internet or a cloud environment l
 
 For temporarily publishing a port on your computer on the Internet, we recommend trying [*ngrok*](https://ngrok.com/) or [*localtunnel*](https://theboroer.github.io/localtunnel-www/). In this example we will use *ngrok* because we have made good experiences with this platform.
 
-**Caution:** System's like *ngrok* or *localtunnel* will make a port on your local computer temporarily available on the Internet. Make sure to care for proper protection andr disable the tunnel whenever you do not need it.
+**Caution:** System's like *ngrok* or *localtunnel* will make a port on your local computer temporarily available on the Internet. Make sure to care for proper protection and disable the tunnel whenever you do not need it.
 
 ## Installing *ngrok*
 
