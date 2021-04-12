@@ -33,10 +33,12 @@ Content-Type: application/json
 
 [
     {
+        "gameId": "78e66143-c931-477d-a84f-84e8fb402de2",
         "lastShot": "I1",
         "board": "        W                     H                                       H         WWWW                "
     },
     {
+        "gameId": "584145cd-9be8-4955-810c-3b9ed01a5643",
         "lastShot": "D1",
         "board": "   W        HH                             W              WWW                   WXXXW               "
     }

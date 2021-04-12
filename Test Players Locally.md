@@ -47,6 +47,7 @@ Content-Type: application/json
 
 [
     {
+        "gameId": "78e66143-c931-477d-a84f-84e8fb402de2",
         "lastShot": "A1",
         "board": "        W                     H                                       H         WWWW                "
     }
