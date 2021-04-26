@@ -33,7 +33,7 @@ The API key is particularly interesting for player running in [*Azure Functions*
 
 Once you added your player, you can test it.
 
-If the test is successful, you can start a tournament. During a tournament, your player has to play 100 games and the BSCC engine calculates the average number of shots that it needed to sink all ships.
+If the test is successful, you can start a tournament. During a tournament, your player has to play 500 games and the BSCC engine calculates the average number of shots that it needed to sink all ships.
 
 If somethings goes wrong, you can take a look at your player's log. We do not recommend to attach your debugger while running a tournament online. You will immediately see timeout errors. For debugging, run your player locally (see [[Test Players Locally]] for details).
 
